@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0002-add-two-numbers) |
 | [0067-add-binary](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -673,4 +674,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shankarrc/LeetCode_Solveing/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
